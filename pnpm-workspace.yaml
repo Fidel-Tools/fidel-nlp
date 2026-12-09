@@ -1,0 +1,9 @@
+packages:
+  - packages/*
+  - apps/*
+  - docs
+
+ignoredBuiltDependencies:
+  - esbuild
+  - sharp
+  - unrs-resolver

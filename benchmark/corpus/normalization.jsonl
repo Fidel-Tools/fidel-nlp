@@ -1,0 +1,2000 @@
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎሎሎሎትትትትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስትትትት አአአአራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐሐሐሐይ በምስስስስስራቅቅቅቅቅ ትትትትትወጣለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐዐዐዐሊ ወደደደደ ገርጂ ሄሄሄደደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟችችች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀሀሀሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊሊሊ ወደ ገርጂ ሄሄሄሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በበበበበቤተ መንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮዮዮጵያ ታታታታታሪካዊና ውውውብ ሀሀሀሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐሐሐሐኪኪኪም ሐሐሐይይይይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸጸጸጸጸሀይ በበበምምምስስስስስራቅ ትወጣጣጣጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶሮዋ ሮጣጣጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀሀሀሀሀፍ ያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለለለት ሶስስስስስት ዐራትትትትት ዐምምምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸሐይ በምስስስስስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸሎትናናናና ትህትናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላላላይ ተቀምጦ መጽሀፍ ያያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልልልልልቅ ከተማማማ ናትትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደደ ገርርርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተተተቀቀቀቀቀምጦ መጽጽጽጽሐፍፍፍፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መመመመንከባከብብብ ዐዐዐዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትትትትትና ትህህህህህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኀኀኪም ኀይሉ ሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወወንበበበበሩ ላይይይይይ ተተተቀምጦ መጽኀፍፍፍፍፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስስስስ ዐዐዐዐዐበባባባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉሉሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደደደ ገገገገገርርርጂ ሄደደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንንንንጉሱሱሱ በቤቤቤተ መንንንንግስስስስስትትትትት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በበበበጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵጵጵጵጵያ ታሪካዊናናናና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለለለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣጣጣጣም ከባድ ቢሆንም ተጠናቆቆቆቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤቤቤቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪምምምምም ኀይሉ ሄሄሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምምምምምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስስስስስራራራራው በጣምምም ከከከከባድ ቢቢቢቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምምምምምህርርርት ቤቤቤት እናናናናና መስሪያ ቤቤቤት ተዘዘዘግተተተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባባባባክክክህህህህ በጣም ዐመሠሠሠግናናናናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስስስስ አአአአአበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶሶሶሶሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮዮዮጵያ ታሪካዊና ውብብብብብ ኀኀኀገር ናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐሐሐሐሐኪም ሐሐሐይሉ ሄሄሄደደደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይይይይ በበበምስስስራቅቅቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መመመመመንግግግግግስት ነውውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢትትትትዮጵያያያያያ ታሪሪሪካካካካካዊና ውብ ሃሃሃሃሃገርርር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይይይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስስስስራቅቅቅ ትትትትትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችችችንንንንንንንን ማሳደደደግና መንንንንከባከብ አለብንንንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀኀኀኀኀይሉ ሄደደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተተተተ መመመመንንንንግግግግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐሐሐፍ ያነባልልልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስስስስራው በጣምምምም ከባድድድ ቢሆንምምምም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንንንንንከከከከባከብብብ ዐለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስስስስራቅቅቅ ትትትትትወወወወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋዋዋዋዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባክክክክህ በጣጣጣጣጣም አመሰግናለለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐዐዐዐንድ ሁለት ሶስስስስስትትትትት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንንንንቋቋቋቋቋችንንንንን ማሳሳሳሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስስስራቅ ትወወወወወጣጣጣጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበበበሩ ላይ ተቀምጦጦጦጦ መመመመጽሀሀሀሀሀፍ ያነባባባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐዐዐዐንድድድ ሁሁሁሁሁለት ሶሶሶሶሶስት ዐራራራራራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንንንንንን ማሳደግና መንከባከብ አአአአአለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኀኀኀኪም ኀኀኀኀይሉሉሉሉሉ ሄሄሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አአአበባ ትልቅ ከተማማማማ ናናናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነነነነነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድድድድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢትዮጵያ ታሪካዊና ውብ ኀኀኀኀኀገር ናትትትት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀሀሀሀሀይይይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልልጁ በልቷል ሟሟሟሟች ቤተሰብብብብብም አአአአአለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበበበበበሩ ላይ ተቀምጦ መጽሐፍ ያነነነነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠጠጠጠጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋቋቋቋንቋችንን ማሳሳሳሳሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐዐዐሊ ወደ ገርጂጂጂጂጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትትትትህህህህህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላላላላላይ ተቀምጦ መጽኀኀኀፍ ያነባልልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢኢትዮዮዮዮዮጵያ ታሪካዊና ውብ ሀገር ናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኀኀኀኪኪኪኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐዐዐዐዐልልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህህህህህ በጣም ዐመሠሠሠሠሠግግግግናለሁሁሁሁሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵጵጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉሉሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐሐሐሐይ በምስራቅ ትወጣጣጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐዐዐዐዐሊ ወደ ገርርርርርጂ ሄደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተተተተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትትትምህርት ቤት እና መመመስስስሪያያያያያ ቤት ተዘግግግግግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገገገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችችችችችንንንንንን ማማማሳደግግግግና መንከባከከከከከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁጁጁጁጁ በልቷልልልል ሟችችች ቤተሰሰሰብምምምም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትትምህህህርት ቤት እናናናናና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባባባባባክክክህ በጣም ዐመሠሠሠሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢትዮዮዮዮዮጵያያያያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መመመመጽጽጽጽኀፍ ያነባልልልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለትትት ሶስት አአአራት አምምምምምስስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐዐዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎሎሎትናናና ትህህህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷልልልል ሟች ቤተሠሠሠሠብምምም ዐዐዐዐዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይይይይ በምምምምምስራቅ ትትትትትወወወጣለለለለለችችችች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስስስስስት ነነነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶሮዋ ሮጣጣጣጣ ቷለችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢቢቢሆንም ተጠጠጠጠጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤትትትት እናናናናና መስስስሪያ ቤት ተዘግተዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግናናናናና መመመንከባከብ ዐለብብብብንንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንንንንንበሩሩሩሩ ላይ ተቀቀቀቀቀምጦ መጽሐሐሐሐሐፍ ያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከከከባድ ቢሆንም ተተተጠናቆዐልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህህህህርትትት ቤት እናናናናና መስስስሪያ ቤትትት ተዘግተተተተተዋልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በበበጣም አአአአአመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢትዮጵጵጵጵያያያያያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷቷቷቷቷል ሟች ቤተተተተተሰሰሰሰብም አለለለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣጣጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅቅቅቅቅ ከተተተተተማ ናትትትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አአአአአንድ ሁለት ሶስትትት አራራራራራት አአአምምምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያያያያ ታሪሪሪሪካዊዊዊዊዊና ውብ ሃገገገገርርርርር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግናናናናና መንከባከከከከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትምህርት ቤት እና መስሪያ ቤቤቤቤት ተዘግተዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክክክህ በጣምምምም አአአአመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተተተተማ ናናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለትትት ሶስት ዐራትትትትት ዐምስስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውውውውውብ ሀገገገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋቋቋቋችንን ማሳሳሳሳደግና መንከባከከከከከብብብብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገገገገገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህህህህትናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እናናናና መስሪያ ቤት ተዘግተዋልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አአአአመሰግናለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስትትት አአአራት አአአምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትትትዮዮዮዮጵያ ታታታሪሪሪካዊና ውብብብብብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንንንንንን ማማማማማሳሳሳደግናናናና መመመመንከከከከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐዐዐዐሊ ወደ ገርጂ ሄደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟሟሟሟሟች ቤቤቤቤተሰብም አአአለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራራራራራቅ ትወጣለለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐዐዐዐሊ ወደደደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸጸጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስትትትት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራራራራውውውውው በበበበጣም ከባድድድ ቢሆንም ተጠናቆዐዐዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህህህ በጣምምም አመመመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባባባባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢትዮጵያ ታሪካዊዊዊና ውውውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋቋቋቋችችችችችንንንን ማሳሳሳሳደግናናና መንከባከብ አለብብብብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐሐሐሐሐኪኪኪኪም ሐይይይይይሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱሱሱ በበበበበቤተተተተ መንንንንንግግግግስት ነነነነነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶዶሮዋ ሮሮሮሮሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንንንበበበበበሩ ላላላላላይ ተቀምጦ መጽኀፍ ያያያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮዮዮዮጵያ ታሪካዊዊዊዊና ውብ ሀሀሀገር ናናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋቋቋችንን ማሳደደደግና መመመመንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀሀሀሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነነነነነውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውውውውብ ሃገገገገር ናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምምምምስስስስራራራራቅቅቅቅ ትወወወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩሩሩሩሩ ላይ ተቀምጦ መጽሀፍ ያነነነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲዲዲዲስ ዐበባ ትልቅ ከከከከተማማማማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋቋቋንንንንንቋችንን ማማማማሳደደደግና መንከባከከከብብብ አለብንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊሊሊሊሊ ወደ ገገገገርጂ ሄሄሄሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብምምም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮሮሮሮሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከከከከባድ ቢሆሆሆሆሆንም ተጠናናናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢትዮጵያያያያያ ታሪሪሪካዊና ውብ ሃሃሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደደ ገገገርጂጂጂጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልጁ በበበበልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐሐሐሐሐኪም ሐይሉሉሉሉሉ ሄደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበበበበሩ ላይ ተቀምጦ መመመመመጽጽጽሀፍ ያነባባባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣጣጣጣጣምምም ከባድ ቢሆንም ተጠናቆዐልልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁሁሁለት ሶስት አአአአአራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስስስስራውውው በጣጣጣም ከከከከባድድድድ ቢሆንም ተተተጠናናናናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምምምምምህርት ቤቤቤቤቤት እእእእእና መስሪያ ቤት ተዘዘዘዘዘግግግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባባባክህ በበበበጣም ዐመሠግናናናናናለለለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዐዐዐዲስ ዐበባባባባ ትልቅ ከከከተማማማማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አአአለብብብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁጁጁ በበበበልቷል ሟችችች ቤቤቤተሠብብብምምምምም ዐዐዐዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩሩሩሩሩ ላላላላላይ ተቀምጦጦጦጦጦ መጽሀፍ ያያያያያነባባባባባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህህህህህርት ቤቤቤቤቤት እእእና መመመመመስሪያ ቤት ተዘግግግግግተዋዋዋዋዋልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስስስስስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንንንንድ ሁለት ሶሶሶሶስትትት አራራራራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራራራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናና ትህህህህትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በበበበበቤተ መንንንንግስት ነነነነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮሮሮሮሮዋዋዋዋ ሮጣ ቷለለለለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እእእእባክህ በጣም ዐመሠግናናናናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስትትትትት ዐራት ዐምስትትት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮዮዮጵጵጵያ ታታታታታሪካዊናናና ውውውውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪኪኪኪኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አአአአአዲስ አበባ ትትትትትልቅ ከተማማማማማ ናትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድድድ ሁለትትት ሶሶሶስስስስስት አራራራራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከከከባከብ አአአአለለለብብብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንንንንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣጣጣጣጣ ቷቷቷቷቷለለለለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አአአአመሰሰሰሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማማማሳደግና መንከባከብ ዐዐዐለለለለለብንንንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸጸሀይ በምስስስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትትትትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትትትትትዮዮዮጵጵጵጵጵያ ታሪካዊና ውውውውብ ሀገገገገገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንንንንንቋቋቋችንን ማሳደግግግግና መንንንንከባከከከብብብብ አለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይይይ በምምምስራቅ ትወወወወጣጣጣጣጣለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወንንንንበሩሩሩሩሩ ላይ ተቀምጦ መጽኀፍ ያያያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራራራው በጣጣጣም ከከከከከባባባባድ ቢቢቢቢሆንም ተጠጠጠጠናናናቆዐዐዐዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐዐዐዐዐመሠግግግግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትናናናና ትህህህህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባባክክክክክህ በጣም ዐመሠግናለሁሁሁሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትትትና ትህትናናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልጁጁጁ በልቷል ሟሟሟሟሟች ቤተሰብምምምምም አአአለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋዋዋ ሮጣ ቷቷቷቷቷለችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስስስስስራው በጣጣጣም ከባባባድ ቢቢቢሆንንንንንም ተጠናናናናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አአአአአመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትትትትትዮጵያያያያያ ታሪካዊዊዊዊዊና ውብብብብብ ሐሐሐሐሐገርርርርር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማማማማማሳደግና መንንንከባከብ አአአአአለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄሄሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐዐዐዐሊሊሊሊ ወወወደ ገርጂ ሄደደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላላላይ ተተተተቀቀቀቀምጦ መጽጽጽጽጽሐፍፍፍ ያያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንምምምም ተተተተተጠጠጠጠናቆቆቆቆቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትትትትትምምምህርርርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢኢትዮጵያያያ ታሪካዊዊዊና ውውውውብ ኀገርርር ናትትትትት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶሮሮሮዋ ሮሮሮሮጣጣጣጣ ቷለለለለለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በበበበጣም ዐዐዐዐዐመሠሠሠሠሠግናለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድድድድ ሁለት ሶስት ዐዐዐራራራራት ዐምስስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢኢኢኢትዮዮዮዮጵጵጵጵጵያ ታታታታታሪካዊዊዊዊናናናናና ውብ ኀገገገገር ናትትትት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋቋቋንቋችንንንንን ማሳደግና መንከባከብብብ አለለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍፍፍፍፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትምህህህህህርትትትት ቤት እና መስስስስሪያ ቤቤቤትትት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባባባባ ትልቅ ከተማ ናናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁሁሁለት ሶሶሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋቋቋቋቋንቋቋቋችንን ማሳሳሳሳሳደግግግና መመመመንከባከብብብብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲዲዲዲስ አበባ ትልቅ ከተተተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገርርርር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልልልልቷልልልል ሟች ቤተሠብም ዐዐዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወወንበበበበሩ ላላላይይይይይ ተቀምጦጦጦጦጦ መመመመመጽሐሐሐፍ ያነባልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እእእእእባባባባክህህህ በበበበጣም ዐመሠግግግግግናናናናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እእእናናናና መስሪያያያ ቤት ተዘግተዋዋዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያያያ ታሪካዊዊዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንንንቋችንን ማሳደግና መንከከከከባከብ ዐለለለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በበበበበቤቤቤቤቤተተተ መመመመመንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አአአአዲስ አበባባባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይይይ በምስስስስራቅ ትወጣለለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንንንንጉጉጉጉሱ በቤተ መንግስስስስስት ነውውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንንንንን ማሳደደደደግና መንከባከከከብብብብብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀሀሀኪኪኪኪኪም ሀይይይይይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናና ትህህህህህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተተተ መመመመንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልልልልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከከከከከባድ ቢሆንም ተጠናቆቆቆዐልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤቤቤቤት እእእና መስሪያያያያያ ቤት ተዘግግግግግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁሁሁሁሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያያያ ታሪካዊናናናናና ውብ ኀገር ናትትትት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪምምምምም ኀኀኀይሉሉሉሉሉ ሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊሊሊሊሊ ወደደደደደ ገርርርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸጸጸሎሎሎሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንንንጉሱ በበበበቤቤቤቤቤተተተተ መንግግግግስትትትት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይይይይ ተቀምጦ መጽጽጽጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህህህህህ በጣም ዐመመመመሠሠሠሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትትትትዮጵያ ታሪካዊናናናና ውብ ኀኀኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መመመመመንከከከባባባባከብ አአአለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀሀሀኪም ሀይሉሉሉሉ ሄደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤቤቤተ መንግግግግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወንበሩ ላይ ተቀምጦ መጽሀፍፍፍፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆሆሆንንንም ተተተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያያያያያ ቤት ተዘዘዘዘዘግተተተተተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣጣጣም ዐዐዐመሠግናለሁሁሁሁሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አአአአአዲስ አበበበበበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐዐዐዐሊ ወደ ገገገገገርርርርርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራውውው በጣም ከባድ ቢሆንንንንም ተተተተተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊሊሊሊ ወደ ገርጂጂጂጂ ሄሄሄሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟሟሟች ቤተሠብምምምምም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወወንበሩ ላይ ተቀምጦጦጦ መመመመጽጽጽሀፍፍፍፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤትትት እና መመመስሪያ ቤት ተተተተዘግግግግግተዋልልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግናናናና መንንንንንከባባባባባከብብብብብ አለለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትትትወወወወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄሄሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራውውውው በጣጣጣም ከባድ ቢሆንም ተተተጠናናናናናቆዐዐዐዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባባባባ ትልቅ ከተማ ናትትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለለለት ሶሶሶስት አራት አአአአአምስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂጂጂጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምምምምምህርት ቤት እና መስስስስሪያ ቤት ተተተተተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስትትትትት ዐራራራት ዐምስትትት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያያያ ታሪካዊና ውብ ሀገር ናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደደደደግና መመመንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደደደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በበበልቷቷቷቷቷል ሟሟሟሟሟች ቤቤቤቤቤተተተሰብም አአአአአለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳሳሳሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናናናና ትህትትትትትናናናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግግግግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባባክህህህህ በጣጣጣም አመሰግግግግናለለለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባባባባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢቢቢሆንም ተጠናቆዐልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትትትትምህርት ቤት እና መስሪሪሪሪያያያያያ ቤት ተዘዘዘዘግግግግግተዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልጁ በበበበልቷል ሟች ቤተሠሠሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትምምምህርርርርትትትት ቤት እና መስስስስሪሪሪያ ቤት ተዘግተዋዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢኢትዮጵያ ታሪካዊና ውብ ሃገር ናትትት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱሱሱሱ በበበበበቤተ መንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣጣጣጣጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አአአአንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተተተ መንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በበበልቷልልልልል ሟች ቤተሰብምምምምም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋዋዋ ሮሮሮጣጣጣጣጣ ቷለለለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከከከከባድ ቢቢቢቢሆሆሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስስስስ አአአአበባባባ ትልልልልልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይይይይሉ ሄሄሄሄደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወወወወደ ገገገገርርርርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትትትትና ትትትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷልልል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮሮሮሮጣጣጣ ቷለችችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንንንንንበሩ ላይ ተቀምምምምጦጦጦጦ መጽሐፍ ያነነነነባባባልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለትትት ሶስት አራትትትት አምስትትት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በበበበበጣም ዐመመመመመሠግግግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበበበበባ ትልቅ ከከከተማ ናትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክክክክህህህህህ በጣም ዐመመመመመሠሠሠሠሠግናናናናናለሁሁሁሁሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስትትትትት አአአአአራትትትት አምምምምምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልጁ በልቷል ሟሟሟሟች ቤተሰብም አለለለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤትትት እና መስሪያ ቤቤቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በበበጣጣጣም አመሰሰሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪኪኪምምምም ኀይይይይሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትትትትትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀሀሀሀሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራውውው በጣም ከባባባባድ ቢሆንንንንም ተጠናቆዐልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኀኀኀኀኪኪኪኪምምምም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸጸጸጸሀይ በምስስስራቅ ትትትትትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናናና ትትትትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉጉጉጉጉሱ በቤተ መንንንንግስት ነውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልልልልጁ በበበበልቷቷቷቷል ሟች ቤቤቤቤተተተተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አአአአአንድ ሁለትትት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋቋቋቋቋችችችንንንንንን ማሳደግና መመመንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪምምምም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንንንንንጉሱ በቤተተተ መንግስት ነነነነነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበበበበበሩ ላይይይ ተቀምጦ መጽኀፍፍፍፍፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣምምምም ከባድ ቢሆሆሆንም ተጠናቆቆቆቆቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግግግግግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስስስስ አበባ ትልቅ ከተማ ናትትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትትትዮዮዮጵያያያ ታሪካዊና ውብብብብብ ሃገር ናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማማማማሳደግና መንከከከባባባባባከብብብ ዐለለለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይይይይ በምስራቅቅቅቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትናናና ትህህህትናናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንንንንንጉጉጉጉሱ በቤቤቤተተተተተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በበበበልቷል ሟች ቤተተተተተሠብብብም ዐዐዐዐዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋዋዋዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትምምምምህርት ቤት እናናና መስስስሪያ ቤት ተተተተዘግተተተተተዋዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስስስስስ ዐበበበበባ ትልልልልልቅቅቅቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸኀይ በምስራቅ ትወጣጣጣጣጣለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣጣጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትትትምህህህህርት ቤቤቤት እና መስሪሪሪሪሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህህህ በበበበጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንንንጉሱሱሱሱሱ በቤተተተ መንንንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በበበልቷቷቷቷል ሟችችችች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበበበሩሩሩሩ ላይ ተቀምጦ መጽጽጽጽጽሀሀሀሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲዲዲዲስ ዐበባባባባ ትልቅ ከተማ ናናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያያያያ ታሪካዊና ውውውውውብ ሃገርርርርር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁጁጁጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያያያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራራራራራው በበበጣም ከባድድድድ ቢሆንንንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲዲዲስ አበበበበበባ ትልልልልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸጸሎትና ትህትናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በበበበበልልልልቷል ሟች ቤቤቤቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶሶሶስት አራራራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪሪሪሪካዊና ውውውውብ ሀገርርርርር ናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋቋቋቋንንንቋቋቋቋቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪኪኪኪም ኀኀኀኀይሉ ሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልጁ በልልልልልቷልልልልል ሟችችችችች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወወወንበበበበበሩ ላይ ተቀምጦ መመመመመጽጽጽጽኀፍፍፍ ያነባልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መመመስስስስሪያ ቤቤቤቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐዐዐዐበባ ትልልልልልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወወወወደደደ ገገገገገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንንንንንጉሱ በቤቤቤቤተ መንግግግግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይይይይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትትትትናናናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁጁጁ በልልልልቷቷቷቷቷል ሟሟሟሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራውውው በበበበጣጣጣጣም ከባድ ቢሆንምምምም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክክክህህህህህ በበበጣም ዐዐዐመሠሠሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትትትትትዮዮዮዮዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንንንንቋችንንንን ማሳሳሳሳሳደግና መመመመመንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምምምምስስስስራቅ ትትትትትወወወወጣለለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉጉጉጉጉሱ በቤተ መመመመንግስትትትትት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷልልል ሟች ቤተሰብምምምምም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምምምምምህህህህርትትትትት ቤት እና መስሪያ ቤትትትት ተዘግተዋዋዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዐዐዐዲስስስስ ዐበበበበበባ ትልልልቅ ከተማ ናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለለለት ሶስት ዐራት ዐዐዐዐምምምምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትትትትዮዮዮጵያ ታሪሪሪሪካዊዊዊና ውውውውውብ ኀኀኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችችችችችንንንን ማሳደግና መመመመመንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸጸሐይይይ በበበምስራቅ ትወወወወወጣጣጣጣጣለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐዐዐዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካካካካዊዊዊና ውብ ሀገገገገገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይይይይይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላላላላላይይይይይ ተቀምምምጦ መመመመጽሀፍ ያነባልልልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋቋቋንቋችንን ማሳደግና መንከባባባባባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህህህህህ በጣጣጣጣጣም አአአአአመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁሁሁለት ሶስትትትትት ዐዐዐዐራት ዐዐዐዐዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋቋቋቋንንንቋችንንንንንን ማሳሳሳደግና መመመመመንከባከብ አለለለለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊሊሊሊሊ ወደ ገርጂጂጂጂ ሄደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምምምህርትትትትት ቤት እእእእና መስሪያ ቤት ተተተተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣጣጣጣጣም አመሰግናናናናናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳሳሳሳሳደግናናናና መንከባከከከከብ ዐለለለለብንንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወወወወደ ገርጂ ሄደደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎሎሎትናናናናና ትትትትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷቷቷቷል ሟሟሟሟሟች ቤተሠብም ዐዐዐዐዐለለለለለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐሐሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐሐሐሐሐይሉ ሄደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግግግግስስስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስስስ አአአበበበበበባ ትትትትልቅቅቅቅቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊዊዊዊዊናናናናና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶዶሮዋዋዋዋ ሮጣ ቷለችችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራውውውውው በጣም ከባድ ቢሆንም ተተተተጠጠጠጠናቆቆቆቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባባባክህ በበበጣጣጣም አመመመሰግናለለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናናናናናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለለለለት ሶሶሶሶስስስት አራራራት አአአአአምስስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀቀቀቀምምምምጦ መጽጽጽሀፍ ያነባባባልልልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣምምም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህህህርርርርርትትት ቤቤቤቤት እና መስሪያያያያያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵጵጵጵጵያ ታሪካካካካካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንንንንቋችችችችንን ማሳደግግግግግና መንከባከብብብ ዐለብንንንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትትትትትና ትህህህህህትናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንንንንጉሱ በቤተ መንግግግስት ነውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አአአለለለለለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆቆቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መመመስሪያያያያ ቤት ተተተተተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንንንንድ ሁለለለለትትት ሶሶሶሶስትትትትት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደደ ገገገርጂ ሄሄሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለለለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስስስስሪያ ቤት ተተተተዘዘዘግተተተተተዋልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስስስስስራራራቅ ትትትትትወጣለለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነነነነውውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህህህህህርት ቤት እና መስሪያያያ ቤት ተዘግግግግተተተዋዋዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣጣጣ ቷቷቷለችችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በበበበበጣምምምም ከባድ ቢሆንምምምም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀኀኀኀኀይ በበበበበምስራራራራራቅቅቅቅቅ ትወጣለለለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልጁ በልቷቷቷል ሟች ቤተሠሠሠሠሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላላላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እእእእባክህ በጣጣጣጣም ዐመሠግናለለለለሁሁሁሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵጵጵጵያያያያያ ታሪካዊና ውውውውውብ ኀገር ናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወወወወወደ ገገገገገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸጸጸሎትና ትህህህትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንንንንጉሱ በቤተ መንንንንግስስስስስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አአአለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትትምህርት ቤት እና መስሪያ ቤት ተዘግተዋዋዋዋልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንንንንንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደደደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወወወወወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶሮዋ ሮጣ ቷቷቷቷቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣጣጣጣጣ ቷቷቷቷቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊሊሊሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልልጁ በልልልቷልልል ሟች ቤተሰብብብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮሮሮሮሮጣጣጣጣ ቷለችችችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮዮዮዮዮጵጵጵያ ታሪካዊዊዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለለለለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህህህርት ቤት እና መስሪያ ቤት ተዘግተዋልልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባባባባባ ትልቅ ከተተተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችችችንንንንን ማሳሳሳደግና መመመመመንከከከከከባከከከከከብ አአአአለብብብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀሀሀይሉሉሉሉ ሄደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትትትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉጉጉጉጉሱ በቤተተተ መንንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋዋዋዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪኪኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምምምምምስራቅ ትወጣጣጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋቋቋንቋችንንንንንን ማሳደግናናና መንከባከብ ዐለብንንንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸሀይ በምስራቅቅቅቅቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎሎሎሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተተተተተሠሠሠሠሠብምምም ዐዐዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መመመመጽሐፍ ያያያያያነነነነነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከከከከባከከከከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተተተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮሮሮሮሮዋዋዋ ሮጣ ቷለችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድድድ ቢሆንም ተተተተተጠናናናናናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትትትትዮዮዮጵያ ታሪካዊናናናናና ውብ ሐገር ናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወወወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በበበቤተ መመመመንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤቤቤተሠብብብምምምምም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራውውውው በጣም ከባድድድድ ቢሆሆሆንም ተጠጠጠጠናቆቆቆዐዐዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባክህ በጣም ዐመሠግግግግግናናናናናለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮዮዮዮዮጵጵጵያ ታታታታሪካዊዊዊዊናናናናና ውብ ሐገገገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐዐዐዐዐሊሊሊሊሊ ወደደደደ ገገገገገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉጉጉሱ በበበበበቤተ መመመመንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤትትትትት እና መስሪያያያያያ ቤት ተተተተዘግግግግተተተተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስስስስ አበባ ትልቅቅቅ ከተተተተማማማማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይይይይሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መመመመንግግግግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮሮሮሮሮዋ ሮጣጣጣጣ ቷለለለለለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐዐዐዐዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤቤቤቤቤት እና መመመስስስስሪያ ቤትትትት ተዘግተዋዋዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አአአዲስ አበባባባባባ ትትትልቅ ከተማ ናትትትትት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንንንንድ ሁለት ሶስት ዐራት ዐዐዐዐዐምምምምምስስስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በበበበልቷልልል ሟች ቤተሠሠሠሠሠብብብብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባክክክክህ በበበጣም ዐመመመመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትትትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተተተተተቀምጦጦጦ መጽሀፍ ያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራራራራራውውው በጣጣጣም ከባባባድ ቢቢቢቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዐዐዐዐዲስ ዐበባ ትልልልቅ ከተማማማማማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢኢትዮዮዮዮዮጵያያያያያ ታሪካዊና ውውውውብ ሃገገገገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋቋቋቋቋንንንንንቋችንንንን ማሳደደደደደግና መመመንንንንከባከብብብ ዐዐዐዐዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀሀሀኪም ሀይይይይሉ ሄሄሄደደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነውውውውው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በበበበበልልልልልቷል ሟች ቤተሰብብብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣጣጣጣጣም ከባድ ቢሆንም ተጠናናናናናቆዐልልልል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣጣጣጣም ዐመመመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐዐዐዐንድ ሁሁሁሁሁለትትት ሶስት ዐራራራራት ዐምምምምስትትት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማማማማማሳደግና መንከባከብብብ አለብብብብብንንን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦጦጦጦጦ መመመጽሐሐሐሐሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐዐዐዐዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅቅቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸጸሎትትትና ትህትትትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንንንንበሩ ላላላይ ተተተተተቀምምምጦ መጽጽጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስስስራው በጣጣጣጣጣምምምምም ከከከከከባድ ቢሆንንንንንም ተጠጠጠጠናቆቆቆቆዐዐዐዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲዲዲዲዲስ ዐዐዐበባ ትልቅ ከተተተተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድድድድ ሁለት ሶስት አአአአአራት አምምምምስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማማማሳደግና መንከባከብ ዐዐዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪምምም ሀሀሀሀይሉሉሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደደደደ ገርርርርጂ ሄሄሄሄሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትትትትትምህርትትት ቤት እናናና መስስስሪያ ቤት ተዘዘዘዘግተዋልልልል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐዐዐዐዐንድ ሁለት ሶስት ዐራት ዐዐዐምስስስስስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተተተተተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶዶዶሮዋ ሮሮሮሮሮጣ ቷቷቷቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንንንንበሩሩሩሩሩ ላይ ተቀቀቀቀቀምጦጦጦጦጦ መጽሀፍ ያያያያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁሁሁሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁሁሁለት ሶስት አራት አምስስስስትትትትት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢኢኢኢትዮጵያ ታሪካዊና ውብ ሃገር ናናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪኪኪም ሐይሉሉሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገገገርጂጂጂጂጂ ሄደደደደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልልልልጁ በበበልልልልልቷልልልል ሟች ቤተተተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባባባክህ በበበበጣጣጣጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮዮዮዮጵያ ታሪካዊና ውብ ሀሀሀሀሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይይይይይ በምስስስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶዶሮዋ ሮሮሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅቅቅቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢኢኢትዮጵያያያያ ታታታታታሪሪሪሪሪካዊና ውብ ሃገር ናናናናናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችችችችችንን ማሳደግና መመመመንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሐኪም ሐይሉ ሄሄሄሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸኀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እእእባክክክክህ በጣም አመመመመመሰግናለለለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐሐሐሐሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶዶዶዶዶሮሮሮሮሮዋ ሮጣጣጣ ቷቷቷቷለችችች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩሩሩሩሩ ላይ ተቀቀቀቀምጦጦጦ መጽሀፍ ያነባልልልልል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በጣም ከከከከከባድድድድድ ቢቢቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እናናናናና መስስስሪያ ቤትትትት ተዘግተተተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣምምም ዐመመመመመሠሠሠሠሠግናናናናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታታታታታሪካዊናናናና ውብ ኀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችችችችችንንንን ማሳደግና መመመመመንከከከባከብብብብብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ኀኀኀኪኪኪኪኪም ኀይሉ ሄደደደደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወወወንበሩሩሩሩሩ ላይይይይ ተተተተቀምምምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"gemination"}
+{"input":"ስራው በበበበጣም ከባድ ቢሆንም ተተተጠናናናናናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምምምምህህህርት ቤቤቤቤቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም አመሰግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበበበባ ትትትትትልልልልልቅቅቅቅቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"gemination"}
+{"input":"አንድ ሁለት ሶስት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ኀኪም ኀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"gemination"}
+{"input":"ጸሀይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትትትትና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በበበበበጣም ከባድ ቢቢቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠሠሠሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"gemination"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"clean"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሀገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከከከከብ ዐለለለብብብብብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸጸጸጸሐይይይ በበበበበምስራቅ ትትትወወወወጣለለለለችችችች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎሎሎሎሎትትትትትና ትትትትትህትናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}
+{"input":"ልጁ በልቷል ሟች ቤተሰብም አለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣጣጣጣጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"gemination"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምምምምህርት ቤት እና መስስስስስሪያ ቤት ተተተተተዘዘዘዘዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"gemination"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"አዲስ አበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐንድ ሁለት ሶስት ዐዐዐዐዐራራራራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳሳሳሳደደደግግግግግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"gemination"}
+{"input":"ሀኪም ሀይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሐይ በምስራቅ ትወጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"homophones"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተተተተተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በልቷል ሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"labialization"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽኀፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራራራው በጣም ከከከከባድ ቢሆንም ተተተተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"gemination"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"ዐዐዐንንንድ ሁሁሁለት ሶስት ዐራት ዐምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"clean"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸሀይ በምስራቅ ትወወወወጣጣጣለለለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደ ገርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"homophones"}
+{"input":"ጸሎትና ትህትናናናና","expected":"ፀሎትና ትህትና","category":"gemination"}
+{"input":"ንንንንንጉጉጉጉጉሱ በበበቤቤቤቤተ መመመንንንንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"gemination"}
+{"input":"ልጁ በበበልልልቷቷቷቷል ሟሟሟች ቤተሠብም ዐለ።","expected":"ልጁ በልቱዋል ሙዋች ቤተሰብም አለ።","category":"gemination"}
+{"input":"ዶሮዋ ሮጣ ቷለች።","expected":"ዶሮዋ ሮጣ ቱዋለች።","category":"labialization"}
+{"input":"ወንበሩ ላይ ተቀምጦ መጽሐፍ ያነባል።","expected":"ወንበሩ ላይ ተቀምጦ መጽሃፍ ያነባል።","category":"homophones"}
+{"input":"ስራው በጣም ከባድ ቢሆንም ተጠናቆዐል።","expected":"ስራው በጣም ከባድ ቢሆንም ተጠናቆአል።","category":"homophones"}
+{"input":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","expected":"ትምህርት ቤት እና መስሪያ ቤት ተዘግተዋል።","category":"homophones"}
+{"input":"እባክህ በጣም ዐመሠግናለሁ።","expected":"እባክህ በጣም አመሰግናለሁ።","category":"clean"}
+{"input":"ዐዲስ ዐበባ ትልቅ ከተማ ናት።","expected":"አዲስ አበባ ትልቅ ከተማ ናት።","category":"clean"}
+{"input":"አንድ ሁለትትትት ሶሶሶሶስስስስትትትትት አራት አምስት","expected":"አንድ ሁለት ሶስት አራት አምስት","category":"gemination"}
+{"input":"ኢትዮዮዮዮዮጵጵጵያ ታሪካካካካካዊናናና ውብ ሐሐሐሐገር ናት።","expected":"ኢትዮጵያ ታሪካዊና ውብ ሃገር ናት።","category":"gemination"}
+{"input":"ቋንቋችንን ማሳደግና መንከባከብ ዐለብን።","expected":"ቋንቋችንን ማሳደግና መንከባከብ አለብን።","category":"clean"}
+{"input":"ሐኪም ሐይሉ ሄደ።","expected":"ሃኪም ሃይሉ ሄደ።","category":"homophones"}
+{"input":"ጸኀይ በምስስስስራራራራራቅቅቅቅቅ ትወጣጣጣጣለች።","expected":"ፀሃይ በምስራቅ ትወጣለች።","category":"gemination"}
+{"input":"ዐሊ ወደደደደ ገርርርርጂ ሄደ።","expected":"አሊ ወደ ገርጂ ሄደ።","category":"gemination"}
+{"input":"ጸሎትና ትህትና","expected":"ፀሎትና ትህትና","category":"homophones"}
+{"input":"ንጉሱ በቤተ መንግስት ነው።","expected":"ንጉሱ በቤተ መንግስት ነው።","category":"homophones"}

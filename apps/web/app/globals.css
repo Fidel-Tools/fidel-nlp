@@ -1,0 +1,264 @@
+@import "tailwindcss";
+
+/* Override the default dark variant to use a class selector */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+    font-family: "Loga";
+    src: url("/Loga_Light_4c025211ef.ttf") format("truetype");
+    font-style: normal;
+}
+
+@theme {
+  /* ── Technical Developer Color Palette ────────────────── */
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-light: #60a5fa;
+
+  --color-surface: #fafafa;
+  --color-surface-elevated: #ffffff;
+  --color-surface-hover: #f4f4f5;
+  --color-surface-border: #e4e4e7;
+  --color-surface-border-subtle: #fafafa;
+
+  --color-text-primary: #09090b;
+  --color-text-secondary: #4b5563;
+  --color-text-muted: #71717a;
+  --color-text-inverse: #ffffff;
+
+  --color-success: #10b981;
+  --color-success-bg: #f0fdf4;
+  --color-warning: #f59e0b;
+  --color-warning-bg: #fffbeb;
+  --color-danger: #ef4444;
+  --color-danger-bg: #fef2f2;
+  --color-danger-hover: #dc2626;
+
+  /* ── Dark Mode (Zinc Industrial Palette) ──────────────── */
+  --color-dark-surface: #080809;
+  --color-dark-surface-elevated: #0d0d0f;
+  --color-dark-surface-hover: #18181b;
+  --color-dark-surface-border: #1f1f23;
+  --color-dark-surface-border-subtle: #141416;
+
+  --color-dark-text-primary: #f4f4f5;
+  --color-dark-text-secondary: #8e8e93;
+  --color-dark-text-muted: #52525b;
+
+  /* ── Typography ────────────────────────────────────────── */
+  --font-loga: "Loga", "Outfit", sans-serif;
+  --font-jakarta: "Plus Jakarta Sans", "Outfit", sans-serif;
+  --font-sans: var(--font-jakarta);
+  --font-mono: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+
+  /* ── Technical Radii (Tight & Precise) ────────────────── */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 8px;
+  --radius-2xl: 12px;
+
+  /* Disable shadows globally to achieve Ethiopic Editorial Minimalism */
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+  --shadow-2xl: none;
+}
+
+/* ── Base Resets ──────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #fafaf9;
+  --fg: #111110;
+  --fg-secondary: #666661;
+  --fg-tertiary: #9a9a94;
+  --hairline: rgba(17, 17, 16, 0.09);
+}
+
+.dark {
+  --bg: #080809;
+  --fg: #f4f4f5;
+  --fg-secondary: #8e8e93;
+  --fg-tertiary: #52525b;
+  --hairline: rgba(255, 255, 255, 0.09);
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg);
+  color: var(--fg);
+  transition: background-color 0.2s ease, color 0.2s ease;
+  position: relative;
+  color-scheme: light;
+}
+
+body.dark,
+.dark body {
+  background-color: var(--bg);
+  color: var(--fg);
+  color-scheme: dark;
+}
+
+::selection {
+  background-color: var(--fg);
+  color: var(--bg);
+}
+
+/* ── Focus Ring & Autofill Reset ────────────────────────── */
+:focus-visible {
+  outline: 1.5px solid var(--fg);
+  outline-offset: 2px;
+}
+
+input:focus,
+input:focus-visible,
+textarea:focus,
+textarea:focus-visible,
+select:focus,
+select:focus-visible {
+  outline: none;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--bg) inset !important;
+  box-shadow: 0 0 0 1000px var(--bg) inset !important;
+  -webkit-text-fill-color: var(--fg) !important;
+  caret-color: var(--fg);
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* ── Invisible Scrollbar Globally ────────────────────────── */
+html, body, * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-thin::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* ── Technical Grid Overlay Utility (neutralized for editorial minimalism) ── */
+@utility bg-grid {
+  background-image: none;
+}
+
+/* ── Animations ──────────────────────────────────────────── */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in {
+  animation: slide-in-right 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2.5s ease-in-out infinite;
+}
+
+/* ── Minimal Surface Fallback (for legacy dashboard/settings blocks) ── */
+.glass-card {
+  background: transparent;
+  border: 1px solid var(--hairline);
+}
+
+.dark .glass-card {
+  background: transparent;
+  border: 1px solid var(--hairline);
+}
+
+/* ── Terminal Console Block ──────────────────────────────── */
+.terminal-block {
+  font-family: var(--font-mono);
+  background: #09090b;
+  border: 1px solid #1f1f23;
+  color: #e4e4e7;
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+}
+
+.light .terminal-block {
+  background: #f4f4f5;
+  border-color: #e4e4e7;
+  color: #18181b;
+}
+
+/* ── Prevent transition/animation lag during theme toggle ── */
+.no-transitions,
+.no-transitions *,
+.no-transitions *::before,
+.no-transitions *::after {
+  transition: none !important;
+  animation-duration: 0s !important;
+}

@@ -1,0 +1,44 @@
+{
+  "name": "@fidel-tools/lang-am",
+  "version": "0.4.0",
+  "description": "Amharic language pack for Fidel NLP (by Fidel Tools)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "am.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "Amharic",
+    "NLP",
+    "Ethiopia",
+    "Ge'ez",
+    "Language Pack"
+  ],
+  "author": "Yehonatal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yehonatal/fidel-nlp.git",
+    "directory": "packages/lang-am"
+  },
+  "homepage": "https://fidel-nlp.vercel.app/",
+  "bugs": {
+    "url": "https://github.com/Yehonatal/fidel-nlp/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fidel-tools/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.2.4",
+    "typescript": "^5.0.4"
+  }
+}

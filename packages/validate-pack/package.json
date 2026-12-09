@@ -1,0 +1,46 @@
+{
+  "name": "@fidel-tools/validate-pack",
+  "version": "0.4.0",
+  "description": "Validation and linting CLI for Fidel NLP language packs (by Fidel Tools)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "validate-pack": "./dist/bin.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "Amharic",
+    "NLP",
+    "Ethiopia",
+    "Language Pack",
+    "Validator",
+    "Linter"
+  ],
+  "author": "Fidel Tools Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yehonatal/fidel-nlp.git",
+    "directory": "packages/validate-pack"
+  },
+  "homepage": "https://fidel-nlp.vercel.app/",
+  "bugs": {
+    "url": "https://github.com/Yehonatal/fidel-nlp/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node dist/bin.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.2.4",
+    "typescript": "^5.0.4"
+  }
+}
