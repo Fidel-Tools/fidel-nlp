@@ -7,7 +7,8 @@
     "start": "tsx src/index.ts",
     "dev": "tsx watch src/index.ts",
     "prebuild": "pnpm --filter @fidel-tools/core build && pnpm --filter @fidel-tools/lang-am build",
-    "build": "tsc"
+    "build": "tsc",
+    "deploy": "wrangler deploy"
   },
   "dependencies": {
     "@fidel-tools/core": "workspace:*",
@@ -22,6 +23,7 @@
     "@types/node": "^25.9.3",
     "@types/pg": "^8.20.0",
     "tsx": "^4.0.0",
-    "typescript": "^5.0.4"
+    "typescript": "^5.0.4",
+    "wrangler": "^4.172.1"
   }
 }

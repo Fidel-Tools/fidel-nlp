@@ -12,6 +12,10 @@ out/
 **/out/
 .next/
 **/.next/
+.open-next/
+**/.open-next/
+.wrangler/
+**/.wrangler/
 
 # Test coverage reports
 coverage/

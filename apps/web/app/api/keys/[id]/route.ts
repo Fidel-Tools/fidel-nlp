@@ -1,5 +1,4 @@
-import { apiKeys, db } from "@fidel-tools/db";
-import { and, eq } from "drizzle-orm";
+import { and, apiKeys, db, eq } from "@fidel-tools/db";
 import { headers } from "next/headers";
 import { type NextRequest, NextResponse } from "next/server";
 import { z } from "zod";

@@ -1,8 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { validateApiKey } from "@/lib/api-keys";
 import { apiRateLimit, apiRateLimitPro } from "@/lib/rate-limit";
-import { db, usageLogs, users } from "@fidel-tools/db";
-import { eq } from "drizzle-orm";
+import { db, eq, usageLogs, users } from "@fidel-tools/db";
 
 export async function withApiAuth(
   req: NextRequest,
