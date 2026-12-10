@@ -56,7 +56,7 @@ stems.forEach(s => {
   return (
     <div className="animate-in fade-in duration-300">
       {/* Title block */}
-      <div className="sticky top-0 z-20 px-6 md:px-8 pt-6 md:pt-8 pb-5 bg-[#fafafa]/95 dark:bg-[#030303]/95 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-900 transition-colors duration-200 space-y-2 mb-6 md:mb-8">
+      <div className="sticky top-0 z-20 px-6 md:px-8 pt-6 md:pt-8 pb-5 bg-[#fafaf9] dark:bg-[#080809] border-b border-[var(--hairline)] transition-colors duration-200 space-y-2 mb-6 md:mb-8">
         <div className="flex items-center gap-2.5">
           <div className="p-1.5 rounded-md bg-blue-500/10 text-blue-500">
             <TagIcon className="w-5 h-5" />
@@ -93,7 +93,7 @@ stems.forEach(s => {
                   <button
                     onClick={generateTags}
                     disabled={loading}
-                    className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-xs font-bold font-sans transition-all active:scale-95 cursor-pointer shadow-sm"
+                    className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-md text-xs font-bold font-sans transition-all active:scale-[0.97] cursor-pointer"
                   >
                     {loading ? "Extracting..." : "Generate Tags"}
                   </button>

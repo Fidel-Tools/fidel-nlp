@@ -128,49 +128,38 @@ export default function DevHubPage() {
   ];
 
   return (
-    <div className="space-y-8 w-full max-w-6xl mx-auto px-4 py-2 animate-in fade-in slide-in-from-bottom-4 duration-500">
-      
-      {/* Hero Welcome banner with Uptime Status */}
-      <div className="relative rounded-2xl border border-zinc-200 dark:border-zinc-900 bg-white/50 dark:bg-zinc-950/25 backdrop-blur-md p-6 md:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 overflow-hidden">
-        <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500/5 rounded-full blur-3xl pointer-events-none" />
-        
-        <div className="space-y-3 max-w-xl">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/5 dark:bg-blue-500/10 border border-blue-500/15 dark:border-blue-500/20 text-[10px] font-mono font-bold text-blue-600 dark:text-sky-400 uppercase tracking-wider">
-            <Cpu className="w-3.5 h-3.5" />
-            <span>Developer Sandbox & Verification Hub</span>
-          </div>
-          
-          <h2 className="text-3xl font-extrabold tracking-tight text-zinc-900 dark:text-white leading-tight">
+    <div className="space-y-8 w-full max-w-6xl mx-auto px-6 py-8">
+      {/* Header with API Status */}
+      <div className="pb-6 border-b border-[var(--hairline)] flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div className="space-y-2 max-w-xl">
+          <h1 className="text-2xl font-semibold text-[var(--fg)]">
             Developer Tools Hub
-          </h2>
-          <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed font-semibold">
-            Explore dynamically-compiled JS, WASM, and Python latency and accuracy benchmarks compared against world-class targets, and launch play sandboxes directly from the console sidebar.
+          </h1>
+          <p className="text-sm text-[var(--fg-secondary)] leading-relaxed">
+            JS, WASM, and Python throughput and accuracy benchmarks compared against target thresholds.
           </p>
         </div>
 
-        {/* API Status & Uptime Visualization Block */}
-        <div className="p-4 rounded-xl border border-zinc-200 dark:border-zinc-900 bg-white/80 dark:bg-zinc-950/40 shrink-0 lg:max-w-md w-full flex flex-col justify-between gap-3 shadow-inner">
-          <div className="flex items-center justify-between font-mono">
-            <div className="text-[9px] font-bold text-zinc-400 uppercase tracking-wider">
-              API Engine Status
-            </div>
-            <div className="text-[10px] font-bold text-emerald-500 flex items-center gap-1.5">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              <span>OPERATIONAL</span>
-            </div>
+        {/* API Status Strip */}
+        <div className="p-4 rounded-md border border-[var(--hairline)] bg-white dark:bg-[#0d0d0f] shrink-0 lg:max-w-sm w-full flex flex-col justify-between gap-2.5">
+          <div className="flex items-center justify-between text-xs">
+            <span className="font-medium text-[var(--fg-secondary)]">API Engine</span>
+            <span className="font-mono text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+              Operational
+            </span>
           </div>
-          
+
           <div className="space-y-1.5">
-            <div className="flex gap-0.5 justify-between h-5">
+            <div className="flex gap-0.5 justify-between h-4">
               {Array.from({ length: 30 }).map((_, i) => {
-                // Introduce a minor degradation on day 18 for high fidelity statusPage feel
                 const isDegraded = i === 17;
                 return (
                   <div
                     key={i}
                     className={`h-full flex-grow rounded-[2px] transition-colors ${
-                      isDegraded 
-                        ? "bg-amber-500/80 hover:bg-amber-500" 
+                      isDegraded
+                        ? "bg-amber-500/80 hover:bg-amber-500"
                         : "bg-emerald-500/85 hover:bg-emerald-500"
                     }`}
                     title={isDegraded ? "Day 18: Latency surge (180ms p95)" : "Operational: 100% uptime"}
@@ -178,33 +167,33 @@ export default function DevHubPage() {
                 );
               })}
             </div>
-            <div className="flex justify-between items-center text-[11px] font-bold text-zinc-450 dark:text-zinc-550 font-mono">
-              <span>30D AGO</span>
-              <span>99.99% UPTIME</span>
-              <span>TODAY</span>
+            <div className="flex justify-between items-center text-[11px] font-mono tabular-nums text-[var(--fg-tertiary)]">
+              <span>30d ago</span>
+              <span>99.99% uptime</span>
+              <span>Today</span>
             </div>
           </div>
         </div>
       </div>
 
       {/* Tabs Menu */}
-      <div className="border-b border-zinc-200 dark:border-zinc-900 flex gap-2">
+      <div className="border-b border-[var(--hairline)] flex gap-4">
         <button
           onClick={() => setActiveTab("performance")}
-          className={`pb-3 text-xs font-bold font-mono tracking-wider uppercase border-b-2 px-2 transition-all cursor-pointer ${
+          className={`pb-3 text-sm font-medium border-b-2 px-1 transition-all duration-150 ease-out active:scale-[0.97] cursor-pointer ${
             activeTab === "performance"
-              ? "border-blue-500 text-blue-500"
-              : "border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200"
+              ? "border-blue-600 text-[var(--fg)]"
+              : "border-transparent text-[var(--fg-secondary)] hover:text-[var(--fg)]"
           }`}
         >
           Throughput Comparison
         </button>
         <button
           onClick={() => setActiveTab("accuracy")}
-          className={`pb-3 text-xs font-bold font-mono tracking-wider uppercase border-b-2 px-2 transition-all cursor-pointer ${
+          className={`pb-3 text-sm font-medium border-b-2 px-1 transition-all duration-150 ease-out active:scale-[0.97] cursor-pointer ${
             activeTab === "accuracy"
-              ? "border-blue-500 text-blue-500"
-              : "border-transparent text-zinc-500 hover:text-zinc-800 dark:hover:text-zinc-200"
+              ? "border-blue-600 text-[var(--fg)]"
+              : "border-transparent text-[var(--fg-secondary)] hover:text-[var(--fg)]"
           }`}
         >
           Quality Gaps & Accuracy

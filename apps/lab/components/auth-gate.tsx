@@ -1,9 +1,12 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Lock, Key, ShieldAlert, Eye, EyeOff } from "lucide-react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Lock, Key, ShieldAlert, Eye, EyeOff, ArrowLeft } from "lucide-react";
 
 export function AuthGateProvider({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
   const [isUnlocked, setIsUnlocked] = useState<boolean | null>(null);
   const [inputPasskey, setInputPasskey] = useState("");
   const [inputPassphrase, setInputPassphrase] = useState("");
@@ -44,11 +47,7 @@ export function AuthGateProvider({ children }: { children: React.ReactNode }) {
     const savedPk = sessionStorage.getItem("fidel-passkey");
     const savedPp = sessionStorage.getItem("fidel-passphrase");
 
-    if (savedPk && savedPp) {
-      setIsUnlocked(true);
-    } else {
-      setIsUnlocked(false);
-    }
+    setIsUnlocked(Boolean(savedPk && savedPp));
   }, []);
 
   const handleUnlockSubmit = async (e: React.FormEvent) => {
@@ -88,57 +87,44 @@ export function AuthGateProvider({ children }: { children: React.ReactNode }) {
     }
   };
 
+  // Landing page is always public before entering the gated console
+  if (pathname === "/") {
+    return <>{children}</>;
+  }
+
   if (isUnlocked === null) {
     return null;
   }
 
   if (!isUnlocked) {
     return (
-      <div className="fixed inset-0 z-[150000] bg-zinc-950 flex items-center justify-center font-sans overflow-y-auto px-4 py-8">
-        <style
-          dangerouslySetInnerHTML={{
-            __html: `
-            @keyframes scanline {
-              0% { transform: translateY(-100%); }
-              100% { transform: translateY(100%); }
-            }
-            .scanline-effect {
-              position: absolute;
-              inset: 0;
-              background: linear-gradient(to bottom, transparent, rgba(59, 130, 246, 0.03) 50%, transparent);
-              animation: scanline 8s linear infinite;
-              pointer-events: none;
-            }
-          `,
-          }}
-        />
-        <div className="scanline-effect" />
+      <div className="fixed inset-0 z-[150000] bg-[#fafaf9] dark:bg-[#080809] flex items-center justify-center font-sans overflow-y-auto px-4 py-8 transition-colors duration-200">
+        <div className="w-full max-w-md rounded-lg border border-[var(--hairline)] bg-white dark:bg-[#0d0d0f] p-7 sm:p-8">
+          <div className="mb-6">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--fg-secondary)] hover:text-[var(--fg)] transition-colors duration-150 mb-5"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              <span>Back to Lab</span>
+            </Link>
 
-        <div className="max-w-md w-full rounded-2xl border border-zinc-800 bg-zinc-900/60 backdrop-blur-xl p-8 shadow-2xl relative">
-          <div className="flex flex-col items-center text-center gap-4 mb-8">
-            <div className="w-14 h-14 rounded-full bg-blue-500/10 border border-blue-500 flex items-center justify-center text-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.15)] animate-pulse">
-              <Lock className="w-6 h-6" />
+            <div className="flex items-baseline gap-2.5 mb-2">
+              <span className="font-loga text-2xl font-light text-[var(--fg)]">ፊደል</span>
+              <span className="text-xs text-[var(--fg-secondary)]">fidel lab</span>
             </div>
 
-            <div className="space-y-1">
-              <div className="flex items-center justify-center gap-1.5 leading-none select-none">
-                <span className="font-loga text-2xl font-light text-white">ፊደል</span>
-                <span className="font-sans font-semibold text-zinc-400 text-sm mt-1">LAB</span>
-              </div>
-              <p className="text-[11px] font-bold font-mono tracking-widest text-zinc-550 uppercase">
-                API GATEWAY SECURITY LOCK
-              </p>
-            </div>
-            <p className="text-xs text-zinc-400 max-w-xs leading-relaxed">
-              This sandbox accesses high-performance natural language models. Please enter your
-              credentials to activate your terminal session.
+            <h1 className="text-lg font-semibold text-[var(--fg)]">Developer Console Access</h1>
+            <p className="text-sm text-[var(--fg-secondary)] mt-1 leading-relaxed">
+              Enter your API key and developer passphrase to unlock the sandbox.
             </p>
           </div>
 
-          <form onSubmit={handleUnlockSubmit} className="space-y-5">
+          <form onSubmit={handleUnlockSubmit} className="space-y-4">
             <div className="space-y-1.5">
-              <label className="text-[10px] font-bold font-mono tracking-wider text-zinc-400 uppercase flex items-center gap-1">
-                <Key className="w-3.5 h-3.5 text-zinc-500" /> Security Passkey / API Key
+              <label className="text-xs font-medium text-[var(--fg)] flex items-center gap-1.5">
+                <Key className="w-3.5 h-3.5 text-[var(--fg-secondary)]" />
+                <span>Passkey or API Key</span>
               </label>
               <div className="relative">
                 <input
@@ -146,12 +132,13 @@ export function AuthGateProvider({ children }: { children: React.ReactNode }) {
                   value={inputPasskey}
                   onChange={(e) => setInputPasskey(e.target.value)}
                   placeholder="fidel_dev_key_... or ft_..."
-                  className="w-full bg-zinc-950 border border-zinc-800 rounded-lg py-2.5 pl-3 pr-10 text-xs font-mono text-zinc-200 placeholder-zinc-700 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                  className="w-full bg-[#fafaf9] dark:bg-[#080809] border border-[var(--hairline)] rounded-md py-2.5 pl-3 pr-10 text-xs font-mono text-[var(--fg)] placeholder:text-[var(--fg-tertiary)] focus:outline-none focus:border-blue-600 transition-colors duration-150"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPasskey(!showPasskey)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-650 hover:text-zinc-300 transition-colors"
+                  aria-label={showPasskey ? "Hide passkey" : "Show passkey"}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[var(--fg-secondary)] hover:text-[var(--fg)] transition-colors cursor-pointer"
                 >
                   {showPasskey ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
@@ -159,21 +146,23 @@ export function AuthGateProvider({ children }: { children: React.ReactNode }) {
             </div>
 
             <div className="space-y-1.5">
-              <label className="text-[10px] font-bold font-mono tracking-wider text-zinc-400 uppercase flex items-center gap-1">
-                <Lock className="w-3.5 h-3.5 text-zinc-500" /> Secret Passphrase
+              <label className="text-xs font-medium text-[var(--fg)] flex items-center gap-1.5">
+                <Lock className="w-3.5 h-3.5 text-[var(--fg-secondary)]" />
+                <span>Passphrase</span>
               </label>
               <div className="relative">
                 <input
                   type={showPassphrase ? "text" : "password"}
                   value={inputPassphrase}
                   onChange={(e) => setInputPassphrase(e.target.value)}
-                  placeholder="Enter secret developer phrase..."
-                  className="w-full bg-zinc-950 border border-zinc-800 rounded-lg py-2.5 pl-3 pr-10 text-xs font-mono text-zinc-200 placeholder-zinc-700 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                  placeholder="Enter developer passphrase"
+                  className="w-full bg-[#fafaf9] dark:bg-[#080809] border border-[var(--hairline)] rounded-md py-2.5 pl-3 pr-10 text-xs font-mono text-[var(--fg)] placeholder:text-[var(--fg-tertiary)] focus:outline-none focus:border-blue-600 transition-colors duration-150"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassphrase(!showPassphrase)}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-zinc-650 hover:text-zinc-300 transition-colors"
+                  aria-label={showPassphrase ? "Hide passphrase" : "Show passphrase"}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 text-[var(--fg-secondary)] hover:text-[var(--fg)] transition-colors cursor-pointer"
                 >
                   {showPassphrase ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
@@ -181,8 +170,8 @@ export function AuthGateProvider({ children }: { children: React.ReactNode }) {
             </div>
 
             {errorMsg && (
-              <div className="flex items-start gap-2 bg-red-950/40 border border-red-900/60 rounded-lg p-3 text-[11px] text-red-400 leading-relaxed font-sans animate-shake">
-                <ShieldAlert className="w-4 h-4 shrink-0 text-red-500 mt-0.5" />
+              <div className="flex items-start gap-2 bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-900/50 rounded-md p-3 text-xs text-red-700 dark:text-red-400 leading-relaxed">
+                <ShieldAlert className="w-4 h-4 shrink-0 text-red-600 dark:text-red-400 mt-0.5" />
                 <span>{errorMsg}</span>
               </div>
             )}
@@ -190,26 +179,21 @@ export function AuthGateProvider({ children }: { children: React.ReactNode }) {
             <button
               type="submit"
               disabled={isVerifying}
-              className="w-full bg-gradient-to-r from-blue-600 to-indigo-650 hover:from-blue-500 hover:to-indigo-550 disabled:opacity-50 text-white rounded-lg py-2.5 text-xs font-bold font-mono tracking-wider uppercase transition-colors shadow-md flex items-center justify-center gap-2"
+              className="w-full min-h-10 bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white rounded-md py-2.5 text-sm font-medium transition-all duration-150 ease-out active:scale-[0.97] cursor-pointer flex items-center justify-center"
             >
-              {isVerifying ? "Verifying Token..." : "Authenticate Session"}
+              {isVerifying ? "Verifying..." : "Unlock Console"}
             </button>
           </form>
 
-          <div className="text-center mt-3">
+          <div className="mt-5 pt-4 border-t border-[var(--hairline)] text-center">
             <a
               href="/login"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-[10px] font-mono text-zinc-500 hover:text-blue-400 transition-colors underline decoration-dotted"
+              className="text-xs text-[var(--fg-secondary)] hover:text-[var(--fg)] transition-colors underline underline-offset-4"
             >
-              Get API Key from Fidel NLP Console
+              Get API key from Fidel NLP Console
             </a>
-          </div>
-
-          <div className="mt-8 border-t border-zinc-850 pt-4 flex flex-col gap-1 text-[8px] font-mono text-zinc-600">
-            <div>[SYS] SYSTEM ENCRYPTION KEY VALIDATION: ACTIVE</div>
-            <div>[SYS] SESSION STATUS: WAITING FOR TOKEN RESPONSE</div>
           </div>
         </div>
       </div>

@@ -51,7 +51,7 @@ const { stems } = await res.json();
   return (
     <div className="animate-in fade-in duration-300">
       {/* Title block */}
-      <div className="sticky top-0 z-20 px-6 md:px-8 pt-6 md:pt-8 pb-5 bg-[#fafafa]/95 dark:bg-[#030303]/95 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-900 transition-colors duration-200 space-y-2 mb-6 md:mb-8">
+      <div className="sticky top-0 z-20 px-6 md:px-8 pt-6 md:pt-8 pb-5 bg-[#fafaf9] dark:bg-[#080809] border-b border-[var(--hairline)] transition-colors duration-200 space-y-2 mb-6 md:mb-8">
         <div className="flex items-center gap-2.5">
           <div className="p-1.5 rounded-md bg-blue-500/10 text-blue-500">
             <Compass className="w-5 h-5" />

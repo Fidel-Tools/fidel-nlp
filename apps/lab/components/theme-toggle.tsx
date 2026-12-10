@@ -4,21 +4,19 @@ import { useState, useEffect } from "react";
 import { Sun, Moon } from "lucide-react";
 
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState<"light" | "dark">("dark");
+  const [theme, setTheme] = useState<"light" | "dark">("light");
 
   useEffect(() => {
     const updateLocalState = () => {
       const saved = localStorage.getItem("fidel-theme") as "light" | "dark" | null;
-      if (saved) {
+      if (saved === "dark" || saved === "light") {
         setTheme(saved);
       } else {
-        const isDark = document.documentElement.classList.contains("dark");
-        setTheme(isDark ? "dark" : "light");
+        setTheme(document.documentElement.classList.contains("dark") ? "dark" : "light");
       }
     };
 
     updateLocalState();
-
     window.addEventListener("fidel-theme-changed", updateLocalState);
     return () => {
       window.removeEventListener("fidel-theme-changed", updateLocalState);
@@ -33,13 +31,13 @@ export default function ThemeToggle() {
     if (nextTheme === "dark") {
       root.classList.add("dark");
       document.body.classList.add("dark");
-      document.body.style.backgroundColor = "#030303";
-      document.body.style.color = "#ffffff";
+      document.body.style.backgroundColor = "#080809";
+      document.body.style.color = "#f4f4f5";
     } else {
       root.classList.remove("dark");
       document.body.classList.remove("dark");
-      document.body.style.backgroundColor = "#fafafa";
-      document.body.style.color = "#09090b";
+      document.body.style.backgroundColor = "#fafaf9";
+      document.body.style.color = "#111110";
     }
 
     window.dispatchEvent(new Event("fidel-theme-changed"));
@@ -47,11 +45,12 @@ export default function ThemeToggle() {
 
   return (
     <button
+      type="button"
       onClick={toggleTheme}
-      className="p-2 rounded-lg border border-zinc-200/50 dark:border-zinc-800/50 hover:bg-zinc-100 dark:hover:bg-zinc-900/40 text-zinc-500 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-zinc-100 cursor-pointer transition-all duration-200"
+      className="min-w-9 min-h-9 inline-flex items-center justify-center rounded-md border border-[var(--hairline)] hover:bg-zinc-100 dark:hover:bg-zinc-900/60 text-[var(--fg-secondary)] hover:text-[var(--fg)] cursor-pointer transition-all duration-150 ease-out active:scale-[0.97]"
       aria-label="Toggle light/dark theme"
     >
-      {theme === "light" ? <Moon size={16} /> : <Sun size={16} />}
+      {theme === "light" ? <Moon size={15} /> : <Sun size={15} />}
     </button>
   );
 }

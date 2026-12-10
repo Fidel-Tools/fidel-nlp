@@ -109,27 +109,27 @@ export default function LabShell({ children }: { children: React.ReactNode }) {
     },
   ];
 
-  // Landing page layout (No sidebar, full screen width, marketing header)
+  // Landing page layout (No sidebar, editorial header)
   if (pathname === "/") {
     return (
-      <div className="min-h-screen flex flex-col w-full relative">
-        <header className="w-full border-b border-zinc-200 dark:border-zinc-900 bg-white/70 dark:bg-black/70 backdrop-blur-md sticky top-0 z-40 transition-colors">
-          <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <Link href="/" className="flex items-center gap-2">
-              <span className="font-loga text-2xl font-light text-zinc-900 dark:text-white select-none tracking-tight">
+      <div className="min-h-screen flex flex-col w-full bg-[#fafaf9] dark:bg-[#080809] transition-colors duration-200">
+        <header className="w-full border-b border-[var(--hairline)] bg-[#fafaf9] dark:bg-[#080809] sticky top-0 z-40 transition-colors duration-200">
+          <div className="w-full max-w-[760px] mx-auto px-6 sm:px-10 h-16 flex items-center justify-between">
+            <Link href="/" className="inline-flex items-baseline gap-2.5 group">
+              <span className="font-loga text-2xl font-light text-[var(--fg)] select-none">
                 ፊደል
               </span>
-              <span className="text-[10px] font-bold tracking-widest text-zinc-405 dark:text-zinc-500 uppercase mt-1.5 font-mono">
-                Labs
+              <span className="text-xs text-[var(--fg-secondary)] group-hover:text-[var(--fg)] transition-colors duration-150">
+                fidel lab
               </span>
             </Link>
 
             <div className="flex items-center gap-4">
               <Link
-                href="/dev/pipeline"
-                className="hidden sm:inline-flex items-center justify-center bg-zinc-900 hover:bg-zinc-800 dark:bg-white dark:hover:bg-zinc-100 text-white dark:text-black font-sans text-xs font-bold px-4 py-2 rounded-lg transition-colors cursor-pointer"
+                href="/dev"
+                className="text-xs font-medium text-[var(--fg-secondary)] hover:text-[var(--fg)] transition-colors duration-150"
               >
-                Launch
+                Console
               </Link>
               <ThemeToggle />
             </div>
@@ -142,37 +142,32 @@ export default function LabShell({ children }: { children: React.ReactNode }) {
 
   // Developer Console layout (Docked full-height sidebar, scroll-locked viewport)
   return (
-    <div className="min-h-screen md:h-screen flex flex-col md:flex-row w-full relative md:overflow-hidden bg-[#fafafa] dark:bg-[#030303]">
+    <div className="min-h-screen md:h-screen flex flex-col md:flex-row w-full relative md:overflow-hidden bg-[#fafaf9] dark:bg-[#080809] transition-colors duration-200">
       {/* Mobile Header (Hidden on Desktop) */}
-      <div className="md:hidden w-full h-16 px-4 border-b border-zinc-200 dark:border-zinc-900 bg-white/80 dark:bg-black/80 backdrop-blur-md flex items-center justify-between sticky top-0 z-40 shrink-0">
-        <Link href="/" className="group flex items-center gap-2.5 select-none">
-          <span className="font-loga text-2xl font-light text-zinc-900 dark:text-white tracking-tight">
+      <div className="md:hidden w-full h-16 px-4 border-b border-[var(--hairline)] bg-[#fafaf9] dark:bg-[#080809] flex items-center justify-between sticky top-0 z-40 shrink-0">
+        <Link href="/" className="group flex items-baseline gap-2 select-none">
+          <span className="font-loga text-2xl font-light text-[var(--fg)]">
             ፊደል
           </span>
-          <div className="relative h-4 overflow-hidden mt-1.5">
-            <span className="block text-[10px] font-bold tracking-widest text-zinc-400 dark:text-zinc-500 uppercase font-mono transition-transform duration-300 group-hover:-translate-y-6">
-              Dev
-            </span>
-            <span className="absolute top-0 left-0 text-[10px] font-bold tracking-widest uppercase font-mono transition-transform duration-300 translate-y-6 group-hover:translate-y-0 whitespace-nowrap text-blue-500">
-              ← Back to Labs
-            </span>
-          </div>
+          <span className="text-xs text-[var(--fg-secondary)] group-hover:text-[var(--fg)] transition-colors duration-150">
+            fidel lab
+          </span>
         </Link>
 
         <div className="flex items-center gap-3">
           <ThemeToggle />
           <button
             onClick={() => setMobileNavOpen(true)}
-            className="p-1.5 border border-zinc-200 dark:border-zinc-800 rounded-md bg-white dark:bg-zinc-950 text-zinc-700 dark:text-zinc-300 cursor-pointer"
+            className="min-w-9 min-h-9 inline-flex items-center justify-center border border-[var(--hairline)] rounded-md bg-white dark:bg-[#0d0d0f] text-[var(--fg)] cursor-pointer transition-transform duration-150 active:scale-[0.97]"
           >
-            <Menu className="w-4.5 h-4.5" />
+            <Menu className="w-4 h-4" />
           </button>
         </div>
       </div>
 
       {/* Desktop Docked Sidebar (Hidden on Mobile) */}
       <aside
-        className={`hidden md:flex flex-col h-screen sticky top-0 shrink-0 transition-all duration-300 ease-in-out z-30 overflow-hidden border-r border-zinc-200 dark:border-zinc-900 bg-zinc-50 dark:bg-[#070709] ${
+        className={`hidden md:flex flex-col h-screen sticky top-0 shrink-0 transition-all duration-200 ease-out z-30 overflow-hidden border-r border-[var(--hairline)] bg-[#fafaf9] dark:bg-[#080809] ${
           isCollapsed ? "w-16" : "w-64"
         }`}
       >
@@ -262,19 +257,11 @@ export default function LabShell({ children }: { children: React.ReactNode }) {
         </div>
 
         {/* Desktop Sidebar Pinned Footer */}
-        <div className="border-t border-zinc-200 dark:border-zinc-900 bg-zinc-100/10 dark:bg-zinc-950/20 p-3 shrink-0 space-y-3">
-          {!isCollapsed && (
-            <div className="flex items-center justify-between px-1">
-              <span className="text-[9px] font-bold font-mono text-zinc-600 dark:text-zinc-400 uppercase tracking-widest whitespace-nowrap">
-                Fidel Dev
-              </span>
-              <Terminal className="w-3.5 h-3.5 text-blue-500" />
-            </div>
-          )}
+        <div className="border-t border-[var(--hairline)] p-3 shrink-0 space-y-3">
           <div className="flex items-center justify-between px-1">
             {!isCollapsed && (
-              <span className="text-[9px] font-bold font-mono text-zinc-650 dark:text-zinc-400 uppercase tracking-widest whitespace-nowrap">
-                Theme Toggle
+              <span className="text-xs font-medium text-[var(--fg-secondary)] whitespace-nowrap">
+                Theme
               </span>
             )}
             <ThemeToggle />
@@ -284,16 +271,16 @@ export default function LabShell({ children }: { children: React.ReactNode }) {
 
       {/* Mobile Navigation overlay drawer */}
       {mobileNavOpen && (
-        <div className="fixed inset-0 z-50 flex flex-col p-6 space-y-6 md:hidden overflow-y-auto bg-[#fafafa]/98 dark:bg-[#030303]/98">
-          <div className="flex items-center justify-between pb-4 border-b border-zinc-200 dark:border-zinc-900">
-            <h2 className="text-xs font-bold uppercase tracking-wider font-mono">
-              Lab Navigation Menu
+        <div className="fixed inset-0 z-50 flex flex-col p-6 space-y-6 md:hidden overflow-y-auto bg-[#fafaf9] dark:bg-[#080809]">
+          <div className="flex items-center justify-between pb-4 border-b border-[var(--hairline)]">
+            <h2 className="text-sm font-medium text-[var(--fg)]">
+              Navigation
             </h2>
             <div className="flex items-center gap-3">
               <ThemeToggle />
               <button
                 onClick={() => setMobileNavOpen(false)}
-                className="p-1.5 border border-zinc-200 dark:border-zinc-900 rounded bg-white dark:bg-zinc-950 text-zinc-550 cursor-pointer"
+                className="min-w-9 min-h-9 inline-flex items-center justify-center border border-[var(--hairline)] rounded-md bg-white dark:bg-[#0d0d0f] text-[var(--fg)] cursor-pointer transition-transform duration-150 active:scale-[0.97]"
               >
                 <X className="w-4 h-4" />
               </button>
